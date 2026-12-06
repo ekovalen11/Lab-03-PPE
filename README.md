@@ -19,7 +19,7 @@
 2. Установка зависимостей:
    ```bash
    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
-   pip install ultralytics kagglehub onnxruntime-gpu==1.26.0
+   pip install -r requirements.txt
 
 3. Скачивание данных(датасет) и подготовка разбиения:
    ```bash
@@ -136,4 +136,4 @@ The training of YoloV8n model was done for 100 epochs and was completed in 2.719
 4. ML App deployment with alarm trigerring.
 
 ## Идентификатор коммита
-Связь метрик с коммитом будет зафиксирована в финальном обновлении.
+Связь метрик и кода зафиксирована на коммите: c4d67e0
