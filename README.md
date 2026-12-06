@@ -1,4 +1,52 @@
+# Лабораторная работа №3: Промышленная видеоаналитика (YOLOv8)
+
+## Описание
+Адаптация модели обнаружения объектов YOLOv8 для поиска средств индивидуальной защиты (СИЗ) на строительной площадке.
+
+## Оборудование (на котором выполнялась работа)
+* **ОС:** Linux Ubuntu
+* **CPU:** Intel Core i5-9300H (4 ядра / 8 потоков)
+* **RAM:** 8 ГБ
+* **GPU:** NVIDIA GeForce GTX 1650 Mobile (4 ГБ VRAM)
+* **Драйвер NVIDIA:** 595.112.07 (CUDA 12.1)
+
+## Установка и запуск
+1. Создайте виртуальное окружение и активируйте его:
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+
+2. Установка зависимостей:
+   ```bash
+   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+   pip install ultralytics kagglehub onnxruntime-gpu==1.26.0
+
+3. Скачивание данных(датасет) и подготовка разбиения:
+   ```bash
+   python src/prepare_data.py
+
+4. Запуск обучения(E1):
+   ```bash
+   python src/e1_train.py
+
+5. Запуск экспорта и замер ONNX:
+   ```bash
+   python src/onnx_export_and_bench.py
+
+## Структура проекта 
+* **configs/** — конфигурации YAML для обучения
+* **data/** — паспорт данных и исходные данные (не коммитятся)
+* **src/** — скрипты для обучения, оценки, визуализации и замеров
+* **tests/** — минимальные автоматические тесты
+* **reports/** — отчеты, графики и галереи ошибок
+* **runs/** — результаты работы Ultralytics (не коммитятся)
+
+## Использование ИИ
+В ходе работы применялся ИИ-ассистент для генерации скриптов разбиения данных, поиска ошибок конфигурации CUDA/ONNX и написания шаблонов отчетов. Все сгенерированные фрагменты кода проверены запуском в среде и тестами (tests/test_pipeline.py). Риски утечки данных и небезопасного кода отсутствуют.
+EOF
+
 # PPE Detection for Construction Site Safety using YoloV8
+
 ![Alt text](assets/videoconstruc2.gif)
 > 4,764 workers died on the job in 2020 (3.4 per 100,000 full-time equivalent workers). Workers in transportation and material moving occupations and construction and extraction occupations accounted for nearly half of all fatal occupational injuries (47.4 percent), representing 1,282 and 976 workplace deaths, respectively. 
 >

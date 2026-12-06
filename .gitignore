@@ -1,0 +1,14 @@
+# Данные (слишком большие для Git)
+data/
+data_split/
+
+# Веса моделей и результаты обучения
+runs/
+*.pt
+*.onnx
+
+# Виртуальное окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
