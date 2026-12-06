@@ -134,3 +134,6 @@ The training of YoloV8n model was done for 100 epochs and was completed in 2.719
 2. Compare with 4 other models by YoloV8.
 3. Create ID tracking of workers and save bounding boxes of workers not wearing proper PPE.
 4. ML App deployment with alarm trigerring.
+
+## Идентификатор коммита
+Связь метрик с коммитом будет зафиксирована в финальном обновлении.
