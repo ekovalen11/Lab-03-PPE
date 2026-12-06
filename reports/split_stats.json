@@ -1,0 +1,13 @@
+{
+    "stats": {
+        "train": 1993,
+        "valid": 393,
+        "test": 415
+    },
+    "groups": {
+        "train": 489,
+        "valid": 105,
+        "test": 106
+    },
+    "overlaps": 0
+}
